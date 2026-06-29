@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ends — embroidered appliqué streetwear (archived)</title>
+<meta name="description" content="ENDS was a two-person Los Angeles streetwear studio built on hand-embroidered appliqué. A sold-out luxury drop, grown organically. 2021–2022. Archived." />
+<meta name="theme-color" content="#ffffff" />
+<meta property="og:title" content="ends — embroidered appliqué streetwear" />
+<meta property="og:description" content="A two-person Los Angeles studio built on hand-embroidered appliqué. A sold-out luxury drop, grown organically. 2021–2022. Archived." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://nikopappas.github.io/ends/" />
+<meta property="og:image" content="https://nikopappas.github.io/ends/img/kobe-gold.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="ends — embroidered appliqué streetwear" />
+<meta name="twitter:description" content="A two-person Los Angeles studio built on hand-embroidered appliqué. A sold-out luxury drop, grown organically. 2021–2022. Archived." />
+<meta name="twitter:image" content="https://nikopappas.github.io/ends/img/kobe-gold.jpg" />
+<link rel="icon" href="img/logo-mark.png" />
+<link rel="apple-touch-icon" href="img/logo-mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --paper:#ffffff;
+    --ink:#0e0e0e;
+    --muted:#7c7a73;
+    --faint:#a6a39b;
+    --line:#e7e5df;
+    --line-2:#d8d6cf;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --sans:"Inter",system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    --pad:clamp(18px,4vw,56px);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{
+    background:var(--paper);color:var(--ink);font-family:var(--sans);
+    line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--ink);color:#fff}
+  :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+  .u{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+  .u:hover{text-decoration-color:var(--faint)}
+  .pad{padding-left:var(--pad);padding-right:var(--pad)}
+  .label{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .rule{border-top:1px solid var(--line)}
+
+  /* Masthead */
+  .masthead{
+    display:grid;grid-template-columns:1.1fr 1.6fr 1.1fr 1fr;gap:24px;align-items:center;
+    padding-top:14px;padding-bottom:14px;border-bottom:1px solid var(--line);
+  }
+  .wordmark{display:inline-flex;align-items:center;line-height:0}
+  .wordmark img{height:38px;width:auto}
+  .masthead .col{font-family:var(--mono);font-size:11.5px;line-height:1.7;color:var(--ink);letter-spacing:.02em}
+  .masthead .col .dim{color:var(--muted)}
+  .masthead .nav{justify-self:end;text-align:right;font-family:var(--mono);font-size:11.5px;line-height:1.7;letter-spacing:.04em}
+
+  /* Intro */
+  .intro{padding-top:clamp(30px,4.5vw,52px);padding-bottom:clamp(18px,2.5vw,30px)}
+  .intro h1{
+    font-weight:500;font-size:clamp(32px,6vw,76px);line-height:1.03;letter-spacing:-.022em;max-width:16ch;
+  }
+  .intro .sub{
+    margin-top:clamp(14px,2vw,22px);max-width:56ch;font-size:clamp(15px,1.7vw,18px);
+    line-height:1.6;color:#2a2924;
+  }
+  .intro .meta{margin-top:18px;display:flex;gap:24px;flex-wrap:wrap}
+
+  /* Story (annotated grid) */
+  .annot{display:grid;grid-template-columns:minmax(120px,1fr) 3fr;gap:clamp(16px,4vw,56px);
+    padding-top:clamp(26px,3.5vw,42px);padding-bottom:clamp(26px,3.5vw,42px)}
+  .annot .body{font-size:clamp(16px,1.9vw,21px);line-height:1.58;letter-spacing:-.005em}
+  .annot .body p{max-width:64ch}
+  .annot .body p + p{margin-top:.9em}
+  .annot .body b{font-weight:600}
+
+  /* At a glance / stats */
+  .colophon{padding-top:clamp(22px,3vw,38px);padding-bottom:clamp(22px,3vw,38px)}
+  .colophon .head{margin-bottom:14px}
+  .dl{border-top:1px solid var(--line-2)}
+  .dl .row{display:grid;grid-template-columns:minmax(120px,1fr) 2fr;gap:24px;
+    padding:10px 0;border-bottom:1px solid var(--line)}
+  .dl .k{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .dl .v{font-size:clamp(15px,1.9vw,18px);font-weight:500;letter-spacing:-.01em}
+  .dl .v small{font-weight:400;color:var(--muted);font-size:.76em;letter-spacing:0}
+
+  /* Gallery (masonry) */
+  .work{padding-top:clamp(20px,3vw,32px);padding-bottom:clamp(28px,4vw,46px)}
+  .work .head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px;gap:16px}
+  .grid{column-count:3;column-gap:clamp(10px,1.4vw,16px)}
+  .item{break-inside:avoid;margin:0 0 clamp(10px,1.6vw,16px);display:block;cursor:zoom-in}
+  .item .ph{display:block;overflow:hidden;background:#f6f5f1}
+  .item .ph img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;
+    transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+  .item:hover .ph img{transform:scale(1.035)}
+  .item .cap{display:flex;justify-content:space-between;gap:12px;padding-top:7px;padding-bottom:2px}
+  .item .cap .t{font-size:12.5px;letter-spacing:.01em}
+  .item .cap .n{font-family:var(--mono);font-size:11px;color:var(--faint);text-transform:lowercase;letter-spacing:.04em}
+
+  /* Footer */
+  footer{border-top:1px solid var(--ink);padding-top:24px;padding-bottom:36px}
+  .fgrid{display:grid;grid-template-columns:1.2fr 1fr 1.2fr;gap:24px;align-items:center}
+  footer .wm{font-weight:600;letter-spacing:.34em;font-size:14px}
+  footer .ft{font-family:var(--mono);font-size:11.5px;line-height:1.8;color:var(--muted);letter-spacing:.02em}
+  footer .ft a{color:var(--ink)}
+  footer .credit{justify-self:end;text-align:right;font-family:var(--mono);font-size:11.5px;line-height:1.8;color:var(--muted);letter-spacing:.02em}
+  footer .credit b{color:var(--ink);font-weight:500}
+
+  /* Lightbox */
+  .lb{position:fixed;inset:0;z-index:100;display:none;background:rgba(255,255,255,.975);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+  .lb.open{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6vh 6vw}
+  .lb img{max-width:min(90vw,760px);max-height:78vh;width:auto;height:auto;object-fit:contain}
+  .lb .lcap{margin-top:16px;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--muted);text-align:center}
+  .lb button{position:absolute;background:none;border:0;color:var(--ink);cursor:pointer;
+    font-family:var(--sans);line-height:1;padding:10px}
+  .lb .lb-x{top:14px;right:18px;font-size:26px}
+  .lb .lb-prev,.lb .lb-next{top:50%;transform:translateY(-50%);font-size:40px;color:var(--muted)}
+  .lb .lb-prev{left:8px}.lb .lb-next{right:8px}
+  .lb .lb-prev:hover,.lb .lb-next:hover,.lb .lb-x:hover{color:var(--ink)}
+
+  @media(max-width:900px){
+    .masthead{grid-template-columns:1fr 1fr;row-gap:16px}
+    .masthead .nav{grid-column:2;justify-self:end}
+    .grid{column-count:2}
+    .fgrid{grid-template-columns:1fr}
+    footer .credit{justify-self:start;text-align:left}
+  }
+  @media(max-width:560px){
+    .masthead{grid-template-columns:1fr;}
+    .masthead .nav{grid-column:1;justify-self:start;text-align:left}
+    .annot{grid-template-columns:1fr}
+    .dl .row{grid-template-columns:1fr;gap:4px}
+    .grid{column-count:1}
+    .lb .lb-prev,.lb .lb-next{font-size:30px}
+  }
+</style>
+</head>
+<body>
+
+  <header class="masthead pad">
+    <div class="wordmark"><img src="img/logo-mark.png" alt="ENDS" /></div>
+    <div class="col">Embroidered appliqué streetwear.<br /><span class="dim">A two-person studio · hand-made.</span></div>
+    <div class="col">Los Angeles, CA<br /><span class="dim">Est. 2021 · Archived 2022</span></div>
+    <nav class="nav">
+      <a class="u" href="https://www.instagram.com/madebyends/" target="_blank" rel="noopener">Instagram</a><br />
+      <a class="u" href="https://www.tiktok.com/@madebyends" target="_blank" rel="noopener">TikTok</a><br />
+      <a class="u" href="https://web.archive.org/web/20220926202155/https://madebyends.com/password" target="_blank" rel="noopener">Archive</a>
+    </nav>
+  </header>
+
+  <section class="intro pad">
+    <h1>Clothes that are made by ends.</h1>
+    <p class="sub">A two-person Los Angeles studio built on hand-embroidered appliqué. Cultural icons turned into wearable art, released in limited drops. Active 2021–2022. Now archived.</p>
+    <div class="intro meta">
+      <span class="label">① Hand-made appliqué</span>
+      <span class="label">② Sold out in 24 hours</span>
+      <span class="label">③ Organic &amp; viral</span>
+    </div>
+  </section>
+
+  <section class="annot pad rule">
+    <div class="label">The brand</div>
+    <div class="body">
+      <p><b>ENDS</b>, a fusion of its founders' names (Niko + Sarah), was a two-person Los Angeles studio turning cultural icons into <b>hand-embroidered appliqué</b> art on premium blanks. Kobe Bryant, Muhammad Ali, MF DOOM, and anime tributes among them.</p>
+      <p>The idea was simple: celebrate the figures who inspired us, and push hand-made appliqué to a level of <b>polish and creativity we weren't seeing anywhere else</b>.</p>
+      <p>Every design was drawn and digitized in-house, then hand-finished on Rue Porter blanks. The debut drop, a limited run at luxury price points, <b>sold out in 24 hours</b>, driven by <b>organic, often viral social marketing</b> with only minimal paid support.</p>
+    </div>
+  </section>
+
+  <section class="colophon pad rule">
+    <div class="head label">At a glance</div>
+    <div class="dl">
+      <div class="row"><div class="k">Founders</div><div class="v">Niko Pappas &amp; Sarah Nguyen <small>Los Angeles</small></div></div>
+      <div class="row"><div class="k">Debut drop</div><div class="v">January 29, 2021 <small>sold out in 24 hours</small></div></div>
+      <div class="row"><div class="k">Sell-through</div><div class="v">100% <small>luxury · limited edition</small></div></div>
+      <div class="row"><div class="k">Growth</div><div class="v">Organic &amp; viral <small>creator-led content · minimal paid spend</small></div></div>
+      <div class="row"><div class="k">TikTok</div><div class="v">4,234 followers <small>175.7K likes</small></div></div>
+      <div class="row"><div class="k">Top videos</div><div class="v">600K+ <small>views</small></div></div>
+      <div class="row"><div class="k">Production</div><div class="v">Designed, digitized &amp; hand-finished <small>in-house</small></div></div>
+      <div class="row"><div class="k">Status</div><div class="v">Archived <small>2022</small></div></div>
+    </div>
+  </section>
+
+  <section class="work pad rule">
+    <div class="head"><span class="label">The work</span></div>
+    <div class="grid">
+      <a class="item" href="img/kobe-gold.jpg"><span class="ph"><img src="img/kobe-gold.jpg" loading="lazy" decoding="async" alt="Kobe Legends Are Forever embroidered hoodie, worn" /></span><span class="cap"><span class="t">Kobe · Legends Are Forever</span><span class="n">worn</span></span></a>
+      <a class="item" href="img/kobe-legends.jpg"><span class="ph"><img src="img/kobe-legends.jpg" loading="lazy" decoding="async" style="aspect-ratio:640/714" alt="Kobe Legends Are Forever hoodie, front" /></span><span class="cap"><span class="t">Kobe · Legends Are Forever</span><span class="n">front</span></span></a>
+      <a class="item" href="img/heaven.jpg"><span class="ph"><img src="img/heaven.jpg" loading="lazy" decoding="async" alt="Kobe Legends Are Forever hoodie, back" /></span><span class="cap"><span class="t">Kobe · Legends Are Forever</span><span class="n">back</span></span></a>
+      <a class="item" href="img/kobe-dunk.jpg"><span class="ph"><img src="img/kobe-dunk.jpg" loading="lazy" decoding="async" alt="Kobe Bryant #8 slam dunk embroidered appliqué hoodie" /></span><span class="cap"><span class="t">Kobe · #8 Slam Dunk</span><span class="n">front</span></span></a>
+      <a class="item" href="img/ali.jpg"><span class="ph"><img src="img/ali.jpg" loading="lazy" decoding="async" alt="Muhammad Ali embroidered appliqué hoodie" /></span><span class="cap"><span class="t">Muhammad Ali</span><span class="n">front</span></span></a>
+      <a class="item" href="img/doom.jpg"><span class="ph"><img src="img/doom.jpg" loading="lazy" decoding="async" style="aspect-ratio:4/5" alt="MF DOOM embroidered appliqué hoodie in olive" /></span><span class="cap"><span class="t">MF DOOM</span><span class="n">worn</span></span></a>
+      <a class="item" href="img/doom-tribute.jpg"><span class="ph"><img src="img/doom-tribute.jpg" loading="lazy" decoding="async" alt="MF DOOM tribute hoodie" /></span><span class="cap"><span class="t">MF DOOM · Tribute</span><span class="n">worn</span></span></a>
+      <a class="item" href="img/itachi-shorts.jpg"><span class="ph"><img src="img/itachi-shorts.jpg" loading="lazy" decoding="async" alt="Itachi Amaterasu embroidered shorts" /></span><span class="cap"><span class="t">Itachi · Amaterasu</span><span class="n">shorts</span></span></a>
+      <a class="item" href="img/site-live.jpg"><span class="ph"><img src="img/site-live.jpg" loading="lazy" decoding="async" alt="ENDS logo embroidered on a sleeve cuff" /></span><span class="cap"><span class="t">ENDS · Sleeve detail</span><span class="n">detail</span></span></a>
+      <a class="item" href="img/itachi-teaser.jpg"><span class="ph"><img src="img/itachi-teaser.jpg" loading="lazy" decoding="async" alt="Itachi Akatsuki embroidered appliqué hoodie" /></span><span class="cap"><span class="t">Itachi · Akatsuki</span><span class="n">worn</span></span></a>
+    </div>
+  </section>
+
+  <footer class="pad">
+    <div class="fgrid">
+      <div class="wm">ENDS</div>
+      <div class="ft">
+        <a class="u" href="https://www.tiktok.com/@madebyends" target="_blank" rel="noopener">TikTok</a> ·
+        <a class="u" href="https://www.instagram.com/madebyends/" target="_blank" rel="noopener">Instagram</a> ·
+        <a class="u" href="https://web.archive.org/web/20220926202155/https://madebyends.com/password" target="_blank" rel="noopener">Archived site</a>
+      </div>
+      <div class="credit">Founded by <b>Niko Pappas</b> &amp; <b>Sarah Nguyen</b><br />Los Angeles · 2021–2022<br />Archived</div>
+    </div>
+  </footer>
+
+  <script>
+  (function(){
+    var items = [].slice.call(document.querySelectorAll('.item'));
+    if(!items.length) return;
+    var data = items.map(function(a){
+      return { src:a.getAttribute('href'), title:(a.querySelector('.t')||{}).textContent || '' };
+    });
+    var lb = document.createElement('div');
+    lb.className = 'lb';
+    lb.innerHTML = '<button class="lb-x" aria-label="Close">\u00d7</button>' +
+                   '<button class="lb-prev" aria-label="Previous">\u2039</button>' +
+                   '<img alt="" />' +
+                   '<button class="lb-next" aria-label="Next">\u203a</button>' +
+                   '<div class="lcap"></div>';
+    document.body.appendChild(lb);
+    var lbImg = lb.querySelector('img'), lbCap = lb.querySelector('.lcap'), idx = 0;
+    function show(n){ idx = (n + data.length) % data.length; lbImg.src = data[idx].src; lbImg.alt = data[idx].title; lbCap.textContent = data[idx].title; }
+    function open(n){ show(n); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+    function close(){ lb.classList.remove('open'); document.body.style.overflow = ''; }
+    items.forEach(function(a, n){ a.addEventListener('click', function(e){ e.preventDefault(); open(n); }); });
+    lb.querySelector('.lb-x').addEventListener('click', close);
+    lb.querySelector('.lb-prev').addEventListener('click', function(e){ e.stopPropagation(); show(idx - 1); });
+    lb.querySelector('.lb-next').addEventListener('click', function(e){ e.stopPropagation(); show(idx + 1); });
+    lb.addEventListener('click', function(e){ if(e.target === lb) close(); });
+    document.addEventListener('keydown', function(e){
+      if(!lb.classList.contains('open')) return;
+      if(e.key === 'Escape') close();
+      else if(e.key === 'ArrowLeft') show(idx - 1);
+      else if(e.key === 'ArrowRight') show(idx + 1);
+    });
+  })();
+  </script>
+
+</body>
+</html>
